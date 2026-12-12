@@ -1,4 +1,10 @@
-# Revisión vigente de disponibilidad — 18 de octubre de 2026
+# Inventario del 12 de diciembre de 2026
+
+Las 14 capturas documentan 112 referencias. El inventario conserva 89 fichas de las capturas, incorpora 23 novedades con tres fotos cada una y deja 12 fichas anteriores visibles como «No disponible». `inventory-2026-12-12.json` contiene los precios y las referencias. `new-arrivals-2026-12-12.json` conserva las galerías y la procedencia de sus fotografías.
+
+`node scripts/sync-inventory-2026-12-12.mjs --plan` muestra los cambios con credenciales administrativas en el entorno. `--apply` comprueba las fotos públicas y guarda un respaldo antes de actualizar la API. `--verify` comprueba el resultado publicado. La reposición de Khamrah deja una unidad para compra y conserva las dos reservas de prueba confirmadas por el propietario.
+
+# Revisión de disponibilidad — 18 de octubre de 2026 (histórico)
 
 El propietario amplió la evidencia a 23 imágenes y confirmó que todos los pedidos son pruebas y que solo debe cambiar el stock. La revisión vigente está en `inventory-availability-review-2026-10-18.json`: **89 referencias disponibles y 8 agotadas**. Se reactivan Armani Code, Uomo Born in Roma, Aventus, Silver Mountain Water, 9PM original y CK Free. Los cinco productos afectados por reservas de prueba mantienen sus pedidos: stock administrativo 2 = 1 reservado + 1 disponible. Los demás datos comerciales permanecen intactos.
 

@@ -220,7 +220,7 @@ export function ProductDetail({
               <Check className="size-4 text-green-700" />
               {product.stock > 0
                 ? `${product.stock} unidades disponibles`
-                : 'Temporalmente agotado'}
+                : 'No disponible'}
             </div>
 
             <div className="mt-6 grid gap-3 sm:grid-cols-[132px_1fr]">

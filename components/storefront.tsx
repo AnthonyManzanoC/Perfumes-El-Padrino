@@ -180,7 +180,7 @@ function ProductCard({
             aria-label={`Añadir ${product.name} al carrito`}
           >
             {soldOut ? (
-              <span className="text-[9px] uppercase">Agotado</span>
+              <span className="text-[9px] uppercase">No disponible</span>
             ) : (
               <Plus className="size-4" />
             )}
@@ -216,7 +216,7 @@ function ProductCard({
           className="mt-auto flex min-h-11 w-full items-center justify-center gap-2 rounded-full bg-[#171611] px-4 text-[11px] font-semibold uppercase tracking-[0.11em] text-white transition hover:bg-[#95722e] disabled:cursor-not-allowed disabled:opacity-40"
         >
           <ShoppingBag className="size-4" />
-          {soldOut ? 'Agotado' : 'Añadir al carrito'}
+          {soldOut ? 'No disponible' : 'Añadir al carrito'}
         </button>
         <p
           className={`mt-3 flex items-center gap-1.5 text-[10px] font-medium ${product.freeShipping ? 'text-green-800' : 'text-[#80601f]'}`}
